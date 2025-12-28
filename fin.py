@@ -346,9 +346,10 @@ class Browser:
             ("esc        back/cancel", 0),
             ("q          quit", 0),
             ("", 0),
-            ("▸ Press : to start", 2),
+            ("▸ Type URL to start", 2),
         ]
         self.page_backup = self.lines[:]
+        self.mode = "input"  # Start in input mode for speed
 
         while True:
             self.draw(scr)
